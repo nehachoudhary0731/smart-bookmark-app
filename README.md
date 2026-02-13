@@ -64,5 +64,5 @@ A modern bookmark manager built with Next.js 14, Supabase, and Tailwind CSS. Fea
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/smart-bookmark-app.git
+   https://github.com/nehachoudhary0731/smart-bookmark-app.git
    cd smart-bookmark-app
